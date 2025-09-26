@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Menu, X, Package } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
+import kanakLogo from '@/assets/kanak-logo.png';
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -36,10 +37,12 @@ const Navbar = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
-          <Link to="/" className="flex items-center space-x-2 group">
-            <div className="hero-gradient p-2 rounded-lg group-hover:scale-105 transition-transform">
-              <Package className="h-6 w-6 text-primary-foreground" />
-            </div>
+          <Link to="/" className="flex items-center space-x-3 group">
+            <img 
+              src={kanakLogo} 
+              alt="Kanak International Logo" 
+              className="h-10 w-10 group-hover:scale-105 transition-transform"
+            />
             <span className="font-bold text-xl text-primary">
               Kanak International
             </span>

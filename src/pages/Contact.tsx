@@ -19,9 +19,9 @@ const Contact = () => {
     {
       icon: Mail,
       title: 'Email Us',
-      content: 'info@kanakinternational.com',
+      content: 'tushar@kanakinternational.org',
       description: 'Send us an email anytime',
-      href: 'mailto:info@kanakinternational.com',
+      href: 'mailto:tushar@kanakinternational.org',
     },
     {
       icon: Phone,
@@ -213,7 +213,7 @@ const Contact = () => {
               Call Now
             </a>
             <a
-              href="mailto:info@kanakinternational.com"
+              href="mailto:tushar@kanakinternational.org"
               className="btn-success flex items-center justify-center"
             >
               <Mail className="h-5 w-5 mr-2" />

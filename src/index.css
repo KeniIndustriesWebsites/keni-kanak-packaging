@@ -6,7 +6,7 @@
 
 @layer base {
   :root {
-    /* Professional color palette for Kanak International */
+    /* Professional color palette for Kanak International - Brown Theme */
     --background: 0 0% 100%;
     --foreground: 210 20% 15%;
 
@@ -16,22 +16,22 @@
     --popover: 0 0% 100%;
     --popover-foreground: 210 20% 15%;
 
-    /* Deep professional blue */
-    --primary: 213 78% 25%;
+    /* Main brand brown from logo */
+    --primary: 18 65% 42%;
     --primary-foreground: 0 0% 100%;
 
-    /* Light blue/gray */
-    --secondary: 210 15% 96%;
-    --secondary-foreground: 210 20% 15%;
+    /* Light cream/beige */
+    --secondary: 35 15% 96%;
+    --secondary-foreground: 18 20% 15%;
 
-    --muted: 210 15% 95%;
-    --muted-foreground: 210 10% 45%;
+    --muted: 35 15% 95%;
+    --muted-foreground: 35 10% 45%;
 
-    /* Eco-friendly green accent */
-    --accent: 145 65% 45%;
+    /* Warm brown accent */
+    --accent: 18 55% 52%;
     --accent-foreground: 0 0% 100%;
 
-    /* Orange CTA color */
+    /* Warm orange CTA color */
     --orange: 25 95% 53%;
     --orange-foreground: 0 0% 100%;
 
@@ -49,8 +49,8 @@
     --radius: 0.75rem;
 
     /* Gradients */
-    --gradient-hero: linear-gradient(135deg, hsl(213 78% 25%), hsl(213 68% 35%));
-    --gradient-accent: linear-gradient(135deg, hsl(145 65% 45%), hsl(145 55% 55%));
+    --gradient-hero: linear-gradient(135deg, hsl(18 65% 42%), hsl(18 55% 52%));
+    --gradient-accent: linear-gradient(135deg, hsl(18 55% 52%), hsl(18 45% 62%));
     --gradient-orange: linear-gradient(135deg, hsl(25 95% 53%), hsl(25 85% 63%));
 
     /* Shadows */
@@ -81,13 +81,13 @@
     --foreground: 0 0% 95%;
     --card: 210 20% 10%;
     --card-foreground: 0 0% 95%;
-    --primary: 213 78% 45%;
+    --primary: 18 65% 52%;
     --primary-foreground: 0 0% 100%;
-    --secondary: 210 20% 15%;
+    --secondary: 35 20% 15%;
     --secondary-foreground: 0 0% 95%;
-    --muted: 210 20% 12%;
-    --muted-foreground: 210 10% 65%;
-    --accent: 145 65% 55%;
+    --muted: 35 20% 12%;
+    --muted-foreground: 35 10% 65%;
+    --accent: 18 55% 62%;
     --accent-foreground: 0 0% 100%;
     --border: 210 20% 20%;
     --input: 210 20% 15%;

@@ -100,10 +100,10 @@ const Footer = () => {
                 <div>
                   <p className="text-sm text-primary-foreground/80">Email</p>
                   <a
-                    href="mailto:info@kanakinternational.com"
+                    href="mailto:tushar@kanakinternational.org"
                     className="text-sm hover:text-accent transition-colors"
                   >
-                    info@kanakinternational.com
+                    tushar@kanakinternational.org
                   </a>
                 </div>
               </div>
