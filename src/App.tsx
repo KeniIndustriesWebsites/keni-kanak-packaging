@@ -10,6 +10,7 @@ import Contact from "./pages/Contact";
 import NotFound from "./pages/NotFound";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
+import ModernBreadcrumb from "./components/ModernBreadcrumb";
 
 const queryClient = new QueryClient();
 
@@ -21,6 +22,7 @@ const App = () => (
       <BrowserRouter>
         <div className="min-h-screen flex flex-col">
           <Navbar />
+          <ModernBreadcrumb />
           <main className="flex-1">
             <Routes>
               <Route path="/" element={<Index />} />

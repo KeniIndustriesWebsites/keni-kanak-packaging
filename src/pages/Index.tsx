@@ -1,5 +1,10 @@
-import { ArrowRight, CheckCircle, Truck, Leaf, Percent, Star, Package, Users, Award } from 'lucide-react';
+import { ArrowRight, CheckCircle, Truck, Leaf, Percent, Star, Package, Users, Award, Sparkles } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { Badge } from '@/components/ui/badge';
+import AnimatedCounter from '@/components/AnimatedCounter';
+import TestimonialsCarousel from '@/components/TestimonialsCarousel';
+import FAQSection from '@/components/FAQSection';
+import FloatingActionButton from '@/components/FloatingActionButton';
 import heroImage from '@/assets/hero-packaging.jpg';
 import productsCollectionImg from '@/assets/products-collection.jpg';
 import bubbleWrapImg from '@/assets/bubble-wrap.jpg';
@@ -56,10 +61,10 @@ const Index = () => {
   ];
 
   const stats = [
-    { icon: Users, label: 'Happy Clients', value: '500+' },
-    { icon: Package, label: 'Products Delivered', value: '10K+' },
-    { icon: Award, label: 'Years Experience', value: '15+' },
-    { icon: Truck, label: 'Cities Covered', value: '50+' },
+    { icon: Users, label: 'Happy Clients', value: 500, suffix: '+' },
+    { icon: Package, label: 'Products Delivered', value: 10000, suffix: '+' },
+    { icon: Award, label: 'Years Experience', value: 15, suffix: '+' },
+    { icon: Truck, label: 'Cities Covered', value: 50, suffix: '+' },
   ];
 
   const benefits = [
@@ -84,7 +89,11 @@ const Index = () => {
         
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center text-primary-foreground">
-            <h1 className="text-5xl md:text-7xl font-bold mb-6 animate-fade-in-up">
+            <Badge variant="glass" className="mb-6 animate-fade-in-up">
+              <Sparkles className="w-3 h-3 mr-1" />
+              Trusted Since 2008
+            </Badge>
+            <h1 className="text-5xl md:text-7xl font-bold mb-6 animate-fade-in-up delay-100">
               Premium Packaging
               <br />Solutions
             </h1>
@@ -93,15 +102,23 @@ const Index = () => {
               From bubble wraps to corrugated boxes, we've got your business covered.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up delay-400">
-              <a href="/products" className="btn-orange text-lg px-8 py-4">
+              <a href="/products" className="btn-orange text-lg px-8 py-4 hover:scale-105 transition-transform">
                 View Products
                 <ArrowRight className="ml-2 h-5 w-5" />
               </a>
-              <a href="/contact" className="btn-success text-lg px-8 py-4">
+              <a href="/contact" className="btn-success text-lg px-8 py-4 hover:scale-105 transition-transform">
                 Get Quote Now
               </a>
             </div>
           </div>
+        </div>
+
+        {/* Floating particles effect */}
+        <div className="absolute inset-0 overflow-hidden pointer-events-none">
+          <div className="absolute top-1/4 left-1/4 w-2 h-2 bg-white/30 rounded-full animate-float" style={{ animationDelay: '0s' }}></div>
+          <div className="absolute top-1/3 right-1/4 w-1 h-1 bg-white/20 rounded-full animate-float" style={{ animationDelay: '2s' }}></div>
+          <div className="absolute bottom-1/4 left-1/3 w-3 h-3 bg-white/10 rounded-full animate-float" style={{ animationDelay: '4s' }}></div>
+          <div className="absolute top-2/3 right-1/3 w-2 h-2 bg-white/25 rounded-full animate-float" style={{ animationDelay: '1s' }}></div>
         </div>
 
         {/* Scroll indicator */}
@@ -113,19 +130,21 @@ const Index = () => {
       </section>
 
       {/* Stats Section */}
-      <section className="py-16 bg-secondary">
+      <section className="py-16 bg-background relative">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
-            {stats.map(({ icon: Icon, label, value }, index) => (
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-8">
+            {stats.map(({ icon: Icon, label, value, suffix }, index) => (
               <div
                 key={label}
-                className={`text-center animate-fade-in-up delay-${(index + 1) * 100}`}
+                className={`text-center p-6 rounded-2xl bg-gradient-to-br from-primary/5 to-accent/5 border border-white/10 shadow-soft hover:shadow-medium transition-all duration-300 hover-lift animate-fade-in-up delay-${(index + 1) * 200}`}
               >
-                <div className="inline-flex items-center justify-center w-16 h-16 rounded-full accent-gradient mb-4">
-                  <Icon className="h-8 w-8 text-accent-foreground" />
+                <div className="hero-gradient w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 animate-glow">
+                  <Icon className="h-8 w-8 text-white" />
                 </div>
-                <div className="text-3xl font-bold text-primary mb-2">{value}</div>
-                <div className="text-muted-foreground">{label}</div>
+                <div className="text-4xl font-bold text-primary mb-2">
+                  <AnimatedCounter end={value} suffix={suffix} />
+                </div>
+                <p className="text-muted-foreground font-medium">{label}</p>
               </div>
             ))}
           </div>
@@ -136,6 +155,9 @@ const Index = () => {
       <section className="py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
+            <Badge variant="gradient" className="mb-4 animate-glow">
+              Why Choose Us
+            </Badge>
             <h2 className="text-4xl md:text-5xl font-bold text-primary mb-6 animate-fade-in-up">
               Why Choose Kanak International?
             </h2>
@@ -148,9 +170,9 @@ const Index = () => {
             {highlights.map(({ icon: Icon, title, description, color }, index) => (
               <div
                 key={title}
-                className={`text-center p-8 rounded-2xl bg-background shadow-soft hover:shadow-medium transition-all duration-300 hover-lift animate-fade-in-up delay-${(index + 1) * 200}`}
+                className={`text-center p-8 rounded-2xl bg-background/60 backdrop-blur-lg border border-white/20 shadow-soft hover:shadow-medium transition-all duration-300 hover-lift animate-fade-in-up delay-${(index + 1) * 200}`}
               >
-                <div className={`${color} w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6`}>
+                <div className={`${color} w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 animate-float`}>
                   <Icon className="h-10 w-10 text-white" />
                 </div>
                 <h3 className="text-2xl font-bold text-primary mb-4">{title}</h3>
@@ -160,7 +182,7 @@ const Index = () => {
           </div>
 
           {/* Benefits List */}
-          <div className="bg-gradient-to-r from-primary/5 to-accent/5 rounded-2xl p-8 animate-fade-in-up delay-600">
+          <div className="bg-gradient-to-r from-primary/5 to-accent/5 rounded-2xl p-8 glass-effect animate-fade-in-up delay-600">
             <h3 className="text-2xl font-bold text-primary mb-6 text-center">
               What Makes Us Different
             </h3>
@@ -180,9 +202,12 @@ const Index = () => {
       </section>
 
       {/* Featured Products */}
-      <section className="py-20 bg-secondary">
+      <section className="py-20 bg-secondary/30">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
+            <Badge variant="gradient" className="mb-4 animate-glow">
+              Best Sellers
+            </Badge>
             <h2 className="text-4xl md:text-5xl font-bold text-primary mb-6 animate-fade-in-up">
               Featured Products
             </h2>
@@ -195,21 +220,21 @@ const Index = () => {
             {featuredProducts.map((product, index) => (
               <div
                 key={product.name}
-                className={`bg-background rounded-xl shadow-soft hover:shadow-medium transition-all duration-300 overflow-hidden hover-lift animate-fade-in-up delay-${(index + 1) * 200}`}
+                className={`bg-background/60 backdrop-blur-lg border border-white/20 rounded-xl shadow-soft hover:shadow-medium transition-all duration-300 overflow-hidden hover-lift animate-fade-in-up delay-${(index + 1) * 200} group`}
               >
                 <div className="relative h-48 overflow-hidden">
                   <img
                     src={product.image}
                     alt={product.name}
-                    className="w-full h-full object-cover transition-transform duration-300 hover:scale-110"
+                    className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
                   />
-                  <div className="absolute top-3 right-3 bg-destructive text-destructive-foreground text-xs px-2 py-1 rounded-full font-medium">
+                  <Badge variant="warning" className="absolute top-3 right-3">
                     {Math.round(((parseFloat(product.originalPrice.slice(1)) - parseFloat(product.price.slice(1))) / parseFloat(product.originalPrice.slice(1))) * 100)}% OFF
-                  </div>
+                  </Badge>
                 </div>
                 <div className="p-6">
                   <div className="flex items-center justify-between mb-3">
-                    <h3 className="text-xl font-semibold text-primary">{product.name}</h3>
+                    <h3 className="text-xl font-semibold text-primary group-hover:text-accent transition-colors">{product.name}</h3>
                     <div className="flex items-center space-x-1">
                       <Star className="h-4 w-4 fill-yellow-400 text-yellow-400" />
                       <span className="text-sm font-medium">{product.rating}</span>
@@ -233,7 +258,7 @@ const Index = () => {
           </div>
 
           <div className="text-center animate-fade-in-up delay-800">
-            <a href="/products" className="btn-primary text-lg px-8 py-4">
+            <a href="/products" className="btn-primary text-lg px-8 py-4 hover:scale-105 transition-transform">
               View All Products
               <ArrowRight className="ml-2 h-5 w-5" />
             </a>
@@ -275,10 +300,19 @@ const Index = () => {
         </div>
       </section>
 
+      {/* Testimonials Carousel */}
+      <TestimonialsCarousel />
+
+      {/* FAQ Section */}
+      <FAQSection />
+
       {/* CTA Section */}
       <section className="py-20 hero-gradient">
         <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
-          <h2 className="text-4xl md:text-5xl font-bold text-primary-foreground mb-6 animate-fade-in-up">
+          <Badge variant="glass" className="mb-6 animate-fade-in-up">
+            Ready to Start?
+          </Badge>
+          <h2 className="text-4xl md:text-5xl font-bold text-primary-foreground mb-6 animate-fade-in-up delay-100">
             Ready to Get Started?
           </h2>
           <p className="text-xl text-primary-foreground/90 mb-8 animate-fade-in-up delay-200">
@@ -286,15 +320,18 @@ const Index = () => {
             for their packaging needs. Get your custom quote today!
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up delay-400">
-            <a href="/contact" className="btn-orange text-lg px-8 py-4">
+            <a href="/contact" className="btn-orange text-lg px-8 py-4 hover:scale-105 transition-transform">
               Get Free Quote
             </a>
-            {/* <a href="tel:+919876543210" className="btn-success text-lg px-8 py-4">
+            <a href="tel:+919876543210" className="btn-success text-lg px-8 py-4 hover:scale-105 transition-transform">
               Call Now: +91 98765 43210
-            </a> */}
+            </a>
           </div>
         </div>
       </section>
+
+      {/* Floating Action Button */}
+      <FloatingActionButton />
     </div>
   );
 };

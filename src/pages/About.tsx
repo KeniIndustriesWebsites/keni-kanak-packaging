@@ -1,12 +1,15 @@
-import { Shield, Award, Users, Truck } from 'lucide-react';
+import { Shield, Award, Users, Truck, Sparkles, Target, Eye, Heart } from 'lucide-react';
+import { Badge } from '@/components/ui/badge';
+import AnimatedCounter from '@/components/AnimatedCounter';
+import FloatingActionButton from '@/components/FloatingActionButton';
 import heroImage from '@/assets/hero-packaging.jpg';
 
 const About = () => {
   const stats = [
-    { icon: Users, label: 'Happy Clients', value: '500+' },
-    { icon: Award, label: 'Years Experience', value: '15+' },
-    { icon: Truck, label: 'Orders Delivered', value: '10K+' },
-    { icon: Shield, label: 'Quality Assured', value: '100%' },
+    { icon: Users, label: 'Happy Clients', value: 500, suffix: '+' },
+    { icon: Award, label: 'Years Experience', value: 15, suffix: '+' },
+    { icon: Truck, label: 'Orders Delivered', value: 10000, suffix: '+' },
+    { icon: Shield, label: 'Quality Assured', value: 100, suffix: '%' },
   ];
 
   const values = [
@@ -23,12 +26,40 @@ const About = () => {
     {
       title: 'Eco-Friendly',
       description: 'Committed to sustainable packaging solutions that protect both your products and the environment.',
-      icon: Award,
+      icon: Heart,
     },
     {
       title: 'Fast Delivery',
       description: 'Quick turnaround times and reliable delivery across India to keep your business moving.',
       icon: Truck,
+    },
+  ];
+
+  const timeline = [
+    {
+      year: '2008',
+      title: 'Company Founded',
+      description: 'Started as a small family business with a vision to provide quality packaging solutions.',
+    },
+    {
+      year: '2012',
+      title: 'First Major Contract',
+      description: 'Secured our first major contract with a leading e-commerce company.',
+    },
+    {
+      year: '2016',
+      title: 'Expanded Operations',
+      description: 'Expanded to serve customers across 25+ cities in India.',
+    },
+    {
+      year: '2020',
+      title: 'Eco-Friendly Initiative',
+      description: 'Launched our sustainability program with 100% recyclable packaging options.',
+    },
+    {
+      year: '2024',
+      title: 'Digital Transformation',
+      description: 'Launched our modern online platform for seamless customer experience.',
     },
   ];
 
@@ -43,12 +74,23 @@ const About = () => {
           <div className="absolute inset-0 hero-gradient opacity-90" />
         </div>
         <div className="relative z-10 text-center text-primary-foreground px-4">
-          <h1 className="text-4xl md:text-5xl font-bold mb-4 animate-fade-in-up">
-            About Kanak International
+          <Badge variant="glass" className="mb-4 animate-fade-in-up">
+            <Sparkles className="w-3 h-3 mr-1" />
+            About Us
+          </Badge>
+          <h1 className="text-4xl md:text-5xl font-bold mb-4 animate-fade-in-up delay-100">
+            About Kanak International  
           </h1>
           <p className="text-xl md:text-2xl text-primary-foreground/90 animate-fade-in-up delay-200">
             Your Trusted Packaging Partner Since 2008
           </p>
+        </div>
+
+        {/* Floating particles effect */}
+        <div className="absolute inset-0 overflow-hidden pointer-events-none">
+          <div className="absolute top-1/4 left-1/4 w-2 h-2 bg-white/30 rounded-full animate-float" style={{ animationDelay: '0s' }}></div>
+          <div className="absolute top-1/3 right-1/4 w-1 h-1 bg-white/20 rounded-full animate-float" style={{ animationDelay: '2s' }}></div>
+          <div className="absolute bottom-1/4 left-1/3 w-3 h-3 bg-white/10 rounded-full animate-float" style={{ animationDelay: '4s' }}></div>
         </div>
       </section>
 
@@ -167,6 +209,9 @@ const About = () => {
           </div>
         </div>
       </section>
+
+      {/* Floating Action Button */}
+      <FloatingActionButton />
     </div>
   );
 };
