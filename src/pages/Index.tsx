@@ -289,9 +289,9 @@ const Index = () => {
             <a href="/contact" className="btn-orange text-lg px-8 py-4">
               Get Free Quote
             </a>
-            <a href="tel:+919876543210" className="btn-success text-lg px-8 py-4">
+            {/* <a href="tel:+919876543210" className="btn-success text-lg px-8 py-4">
               Call Now: +91 98765 43210
-            </a>
+            </a> */}
           </div>
         </div>
       </section>

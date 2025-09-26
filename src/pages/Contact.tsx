@@ -1,4 +1,4 @@
-import { Mail, Phone, MapPin, Clock } from 'lucide-react';
+import { Mail, MapPin, Clock } from 'lucide-react';
 
 const Contact = () => {
 
@@ -10,13 +10,6 @@ const Contact = () => {
       description: 'Send us an email anytime',
       href: 'mailto:tushar@kanakinternational.org',
     },
-    // {
-    //   icon: Phone,
-    //   title: 'Call Us',
-    //   content: '+91 98765 43210',
-    //   description: 'Mon to Sat, 9AM to 6PM',
-    //   href: 'tel:+919876543210',
-    // },
     {
       icon: MapPin,
       title: 'Visit Us',
@@ -77,19 +70,12 @@ const Contact = () => {
             Need Immediate Assistance?
           </h2>
           <p className="text-xl text-muted-foreground mb-8 animate-fade-in-up delay-200">
-            For urgent inquiries or bulk orders, call us directly or send us an email.
+            For urgent inquiries or bulk orders, send us an email and we'll respond promptly.
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up delay-400">
-            <a
-              href="tel:+919876543210"
-              className="btn-primary flex items-center justify-center"
-            >
-              <Phone className="h-5 w-5 mr-2" />
-              Call Now
-            </a>
+          <div className="flex justify-center animate-fade-in-up delay-400">
             <a
               href="mailto:tushar@kanakinternational.org"
-              className="btn-success flex items-center justify-center"
+              className="btn-success flex items-center justify-center px-8 py-4"
             >
               <Mail className="h-5 w-5 mr-2" />
               Email Us
