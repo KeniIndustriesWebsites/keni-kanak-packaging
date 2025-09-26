@@ -95,10 +95,10 @@ const FAQSection = () => {
                 Contact Our Experts
               </a>
               <a 
-                href="tel:+919876543210" 
+                href="mailto:tushar@kanakinternational.org" 
                 className="btn-success hover:scale-105 transition-transform"
               >
-                Call: +91 98765 43210
+                Email Us Now
               </a>
             </div>
           </div>

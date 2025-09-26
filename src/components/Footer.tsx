@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Package, Mail, Phone, MapPin, Facebook, Twitter, Linkedin, Instagram } from 'lucide-react';
+import { Package, Mail, MapPin, Facebook, Twitter, Linkedin, Instagram } from 'lucide-react';
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -108,14 +108,14 @@ const Footer = () => {
                 </div>
               </div>
               <div className="flex items-start space-x-3">
-                <Phone className="h-4 w-4 mt-0.5 text-accent" />
+                <Mail className="h-4 w-4 mt-0.5 text-accent" />
                 <div>
-                  <p className="text-sm text-primary-foreground/80">Phone</p>
+                  <p className="text-sm text-primary-foreground/80">Email</p>
                   <a
-                    href="tel:+919876543210"
+                    href="mailto:tushar@kanakinternational.org"
                     className="text-sm hover:text-accent transition-colors"
                   >
-                    +91 98765 43210
+                    Email Us
                   </a>
                 </div>
               </div>

@@ -154,7 +154,7 @@ const ModernContactForm = () => {
                 <Input
                   id="phone"
                   type="tel"
-                  placeholder="+91 98765 43210"
+                  placeholder="Your phone number"
                   value={formData.phone}
                   onChange={(e) => updateFormData('phone', e.target.value)}
                   className="glass-effect border-primary/20 focus:border-primary"

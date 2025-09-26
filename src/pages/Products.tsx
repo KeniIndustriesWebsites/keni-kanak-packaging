@@ -271,8 +271,8 @@ const Products = () => {
             <a href="/contact" className="btn-orange">
               Request Custom Quote
             </a>
-            <a href="tel:+919876543210" className="btn-success">
-              Call for Bulk Orders
+            <a href="mailto:tushar@kanakinternational.org" className="btn-success">
+              Email for Bulk Orders
             </a>
           </div>
         </div>

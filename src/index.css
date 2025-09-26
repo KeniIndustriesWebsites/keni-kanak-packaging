@@ -352,7 +352,7 @@
 
   .btn-orange {
     background: var(--gradient-orange);
-    @apply text-orange-foreground px-8 py-4 rounded-2xl font-semibold transition-all duration-300 shadow-coral hover:shadow-strong;
+    @apply text-orange-foreground px-6 py-2 rounded-2xl font-semibold transition-all duration-300 shadow-coral hover:shadow-strong;
   }
 
   .btn-orange:hover {

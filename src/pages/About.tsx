@@ -1,7 +1,7 @@
 import { Shield, Award, Users, Truck, Sparkles, Target, Eye, Heart } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import AnimatedCounter from '@/components/AnimatedCounter';
-import FloatingActionButton from '@/components/FloatingActionButton';
+
 import heroImage from '@/assets/hero-packaging.jpg';
 
 const About = () => {
@@ -210,8 +210,7 @@ const About = () => {
         </div>
       </section>
 
-      {/* Floating Action Button */}
-      <FloatingActionButton />
+
     </div>
   );
 };

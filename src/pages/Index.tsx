@@ -4,7 +4,6 @@ import { Badge } from '@/components/ui/badge';
 import AnimatedCounter from '@/components/AnimatedCounter';
 import TestimonialsCarousel from '@/components/TestimonialsCarousel';
 import FAQSection from '@/components/FAQSection';
-import FloatingActionButton from '@/components/FloatingActionButton';
 import heroImage from '@/assets/hero-packaging.jpg';
 import productsCollectionImg from '@/assets/products-collection.jpg';
 import bubbleWrapImg from '@/assets/bubble-wrap.jpg';
@@ -91,7 +90,7 @@ const Index = () => {
           <div className="text-center text-primary-foreground">
             <Badge variant="glass" className="mb-6 animate-fade-in-up">
               <Sparkles className="w-3 h-3 mr-1" />
-              Trusted Since 2008
+              Trusted
             </Badge>
             <h1 className="text-5xl md:text-7xl font-bold mb-6 animate-fade-in-up delay-100">
               Premium Packaging
@@ -102,7 +101,7 @@ const Index = () => {
               From bubble wraps to corrugated boxes, we've got your business covered.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up delay-400">
-              <a href="/products" className="btn-orange text-lg px-8 py-4 hover:scale-105 transition-transform">
+              <a href="/products" className="flex items-center justify-center btn-orange text-lg px-8 py-4 hover:scale-105 transition-transform">
                 View Products
                 <ArrowRight className="ml-2 h-5 w-5" />
               </a>
@@ -128,6 +127,9 @@ const Index = () => {
           </div>
         </div>
       </section>
+
+      {/* Testimonials Carousel */}
+      <TestimonialsCarousel />
 
       {/* Stats Section */}
       <section className="py-16 bg-background relative">
@@ -260,7 +262,7 @@ const Index = () => {
           <div className="text-center animate-fade-in-up delay-800">
             <a href="/products" className="btn-primary text-lg px-8 py-4 hover:scale-105 transition-transform">
               View All Products
-              <ArrowRight className="ml-2 h-5 w-5" />
+              {/* <ArrowRight className="ml-2 h-5 w-5" /> */}
             </a>
           </div>
         </div>
@@ -272,7 +274,7 @@ const Index = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div className="animate-slide-in-left">
               <h2 className="text-4xl md:text-5xl font-bold text-primary mb-6">
-                Trusted Since 2008
+                Trusted
               </h2>
               <p className="text-xl text-muted-foreground mb-6 leading-relaxed">
                 For over 15 years, Kanak International has been India's trusted partner 
@@ -300,8 +302,7 @@ const Index = () => {
         </div>
       </section>
 
-      {/* Testimonials Carousel */}
-      <TestimonialsCarousel />
+      
 
       {/* FAQ Section */}
       <FAQSection />
@@ -323,15 +324,14 @@ const Index = () => {
             <a href="/contact" className="btn-orange text-lg px-8 py-4 hover:scale-105 transition-transform">
               Get Free Quote
             </a>
-            <a href="tel:+919876543210" className="btn-success text-lg px-8 py-4 hover:scale-105 transition-transform">
-              Call Now: +91 98765 43210
+            <a href="mailto:tushar@kanakinternational.org" className="btn-success text-lg px-8 py-4 hover:scale-105 transition-transform">
+              Email Us
             </a>
           </div>
         </div>
       </section>
 
-      {/* Floating Action Button */}
-      <FloatingActionButton />
+
     </div>
   );
 };

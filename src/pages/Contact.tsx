@@ -1,7 +1,5 @@
 import { Mail, MapPin, Clock, Sparkles } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
-import ModernContactForm from '@/components/ModernContactForm';
-import FloatingActionButton from '@/components/FloatingActionButton';
 
 const Contact = () => {
 
@@ -70,26 +68,6 @@ const Contact = () => {
         </div>
       </section>
 
-      {/* Modern Contact Form */}
-      <section className="py-20 bg-gradient-to-br from-primary/5 to-accent/5">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
-            <Badge variant="gradient" className="mb-4 animate-glow">
-              Get Quote
-            </Badge>
-            <h2 className="text-4xl md:text-5xl font-bold text-primary mb-6 animate-fade-in-up">
-              Request a Quote
-            </h2>
-            <p className="text-xl text-muted-foreground animate-fade-in-up delay-200">
-              Tell us about your packaging requirements and we'll provide a custom quote
-            </p>
-          </div>
-          
-          <div className="animate-fade-in-up delay-400">
-            <ModernContactForm />
-          </div>
-        </div>
-      </section>
 
       {/* CTA Section */}
       <section className="py-16 bg-secondary/30">
@@ -100,29 +78,19 @@ const Contact = () => {
           <p className="text-xl text-muted-foreground mb-8 animate-fade-in-up delay-200">
             Our packaging experts are standing by to help you with urgent requirements
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up delay-400">
+          <div className="flex justify-center animate-fade-in-up delay-400">
             <a 
-              href="tel:+919876543210" 
+              href="mailto:tushar@kanakinternational.org" 
               className="btn-orange text-lg px-8 py-4 hover:scale-105 transition-transform"
             >
-              Call Now: +91 98765 43210
-            </a>
-            <a 
-              href="https://wa.me/919876543210" 
-              className="btn-success text-lg px-8 py-4 hover:scale-105 transition-transform"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              WhatsApp Chat
+              Email Us Now
             </a>
           </div>
         </div>
       </section>
 
-      {/* Floating Action Button */}
-      <FloatingActionButton />
-    </div>
-  );
-};
+      </div>
+    );
+  };
 
 export default Contact;

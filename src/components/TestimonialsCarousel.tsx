@@ -96,8 +96,8 @@ const TestimonialsCarousel = () => {
               </CarouselItem>
             ))}
           </CarouselContent>
-          <CarouselPrevious className="glass-effect hover:glass-effect-dark transition-all" />
-          <CarouselNext className="glass-effect hover:glass-effect-dark transition-all" />
+          <CarouselPrevious className="glass-effect hover:glass-effect-dark transition-all -left-4 md:-left-6" />
+          <CarouselNext className="glass-effect hover:glass-effect-dark transition-all -right-4 md:-right-6" />
         </Carousel>
 
         <div className="text-center mt-12">
