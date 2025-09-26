@@ -123,7 +123,7 @@ const Footer = () => {
                 <MapPin className="h-4 w-4 mt-0.5 text-accent" />
                 <div>
                   <p className="text-sm text-primary-foreground/80">Location</p>
-                  <p className="text-sm">Mumbai, Maharashtra, India</p>
+                  <p className="text-sm">Delhi, India - 110045</p>
                 </div>
               </div>
             </div>

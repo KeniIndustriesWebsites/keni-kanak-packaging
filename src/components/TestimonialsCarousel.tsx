@@ -23,7 +23,7 @@ const testimonials = [
   {
     name: 'Mohammad Ali',
     company: 'Ali Textiles',
-    location: 'Mumbai',
+    location: 'Delhi',
     rating: 5,
     text: 'Outstanding customer service and premium packaging materials. The eco-friendly options align perfectly with our sustainability goals.',
     verified: true,

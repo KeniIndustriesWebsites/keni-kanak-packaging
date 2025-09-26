@@ -86,7 +86,7 @@ const About = () => {
           </p>
         </div>
 
-        Floating particles effect
+        {/* Floating particles effect */}
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
           <div className="absolute top-1/4 left-1/4 w-2 h-2 bg-white/30 rounded-full animate-float" style={{ animationDelay: '0s' }}></div>
           <div className="absolute top-1/3 right-1/4 w-1 h-1 bg-white/20 rounded-full animate-float" style={{ animationDelay: '2s' }}></div>
@@ -94,25 +94,6 @@ const About = () => {
         </div>
       </section>
 
-      {/* Stats Section */}
-      {/* <section className="py-16 bg-secondary">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
-            {stats.map(({ icon: Icon, label, value }, index) => (
-              <div
-                key={label}
-                className={`text-center animate-fade-in-up delay-${(index + 1) * 100}`}
-              >
-                <div className="inline-flex items-center justify-center w-16 h-16 rounded-full accent-gradient mb-4">
-                  <Icon className="h-8 w-8 text-accent-foreground" />
-                </div>
-                <div className="text-3xl font-bold text-primary mb-2">{value}</div>
-                <div className="text-muted-foreground">{label}</div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section> */}
 
       {/* Company Story */}
       <section className="py-16">
@@ -126,7 +107,7 @@ const About = () => {
                 <p>
                   Founded in 2008, Kanak International began as a small family business with a 
                   simple vision: to provide high-quality packaging solutions that businesses 
-                  could rely on. What started in a modest warehouse in Mumbai has grown into 
+                  could rely on. What started in a modest warehouse in Delhi has grown into 
                   one of India's most trusted packaging suppliers.
                 </p>
                 <p>

@@ -136,37 +136,11 @@ const Products = () => {
         </div>
       </section>
 
-      {/* Benefits Section */}
-      <section className="py-12 bg-secondary">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {benefits.map(({ icon: Icon, title, description }, index) => (
-              <div
-                key={title}
-                className={`text-center animate-fade-in-up delay-${(index + 1) * 100}`}
-              >
-                <div className="inline-flex items-center justify-center w-16 h-16 rounded-full accent-gradient mb-4">
-                  <Icon className="h-8 w-8 text-accent-foreground" />
-                </div>
-                <h3 className="text-xl font-semibold text-primary mb-2">{title}</h3>
-                <p className="text-muted-foreground">{description}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      
 
       {/* Products Grid */}
       <section className="py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-primary mb-4 animate-fade-in-up">
-              Our Product Range
-            </h2>
-            <p className="text-xl text-muted-foreground animate-fade-in-up delay-200">
-              High-quality packaging materials for all your business needs
-            </p>
-          </div>
 
           {/* Category Filter */}
           <div className="flex flex-wrap justify-center gap-4 mb-12">
