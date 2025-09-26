@@ -27,19 +27,21 @@ const Footer = () => {
   ];
 
   return (
-    <footer className="bg-primary text-primary-foreground">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <footer className="relative overflow-hidden">
+      <div className="absolute inset-0 hero-gradient"></div>
+      <div className="absolute inset-0 bg-black/30"></div>
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Main Footer Content */}
-        <div className="py-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="py-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
           {/* Company Info */}
-          <div className="space-y-4">
-            <div className="flex items-center space-x-2">
-              <div className="accent-gradient p-2 rounded-lg">
-                <Package className="h-6 w-6 text-accent-foreground" />
+          <div className="space-y-6">
+            <div className="flex items-center space-x-3">
+              <div className="glass-effect p-3 rounded-2xl shadow-teal">
+                <Package className="h-8 w-8 text-white" />
               </div>
-              <span className="font-bold text-xl">Kanak International</span>
+              <span className="font-bold text-2xl text-white">Kanak International</span>
             </div>
-            <p className="text-primary-foreground/80 text-sm leading-relaxed">
+            <p className="text-white/90 leading-relaxed">
               Leading packaging solutions provider in India, committed to delivering 
               high-quality, eco-friendly packaging materials for businesses of all sizes.
             </p>
@@ -48,24 +50,24 @@ const Footer = () => {
                 <a
                   key={label}
                   href={href}
-                  className="p-2 rounded-lg bg-primary-foreground/10 hover:bg-accent transition-colors group"
+                  className="glass-effect p-3 rounded-xl text-white hover:bg-white/20 transition-all duration-300 hover:scale-110 hover-glow"
                   aria-label={label}
                 >
-                  <Icon className="h-4 w-4 group-hover:scale-110 transition-transform" />
+                  <Icon className="h-5 w-5" />
                 </a>
               ))}
             </div>
           </div>
 
           {/* Quick Links */}
-          <div className="space-y-4">
-            <h3 className="font-semibold text-lg">Quick Links</h3>
-            <ul className="space-y-2">
+          <div className="space-y-6">
+            <h3 className="font-bold text-xl text-white">Quick Links</h3>
+            <ul className="space-y-3">
               {quickLinks.map(({ path, label }) => (
                 <li key={path}>
                   <Link
                     to={path}
-                    className="text-primary-foreground/80 hover:text-accent transition-colors text-sm"
+                    className="text-white/80 hover:text-white transition-colors hover:translate-x-1 inline-block duration-300"
                   >
                     {label}
                   </Link>
@@ -75,14 +77,14 @@ const Footer = () => {
           </div>
 
           {/* Products */}
-          <div className="space-y-4">
-            <h3 className="font-semibold text-lg">Our Products</h3>
-            <ul className="space-y-2">
+          <div className="space-y-6">
+            <h3 className="font-bold text-xl text-white">Our Products</h3>
+            <ul className="space-y-3">
               {productCategories.map((product) => (
                 <li key={product}>
                   <Link
                     to="/products"
-                    className="text-primary-foreground/80 hover:text-accent transition-colors text-sm"
+                    className="text-white/80 hover:text-white transition-colors hover:translate-x-1 inline-block duration-300"
                   >
                     {product}
                   </Link>
