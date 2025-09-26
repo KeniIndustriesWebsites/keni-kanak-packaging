@@ -1,19 +1,6 @@
-import { Mail, Phone, MapPin, Clock, Send } from 'lucide-react';
-import { Button } from '@/components/ui/button';
-import { Input } from '@/components/ui/input';
-import { Textarea } from '@/components/ui/textarea';
-import { useToast } from '@/hooks/use-toast';
+import { Mail, Phone, MapPin, Clock } from 'lucide-react';
 
 const Contact = () => {
-  const { toast } = useToast();
-
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    toast({
-      title: "Message Sent!",
-      description: "Thank you for contacting us. We'll get back to you within 24 hours.",
-    });
-  };
 
   const contactInfo = [
     {
@@ -23,18 +10,18 @@ const Contact = () => {
       description: 'Send us an email anytime',
       href: 'mailto:tushar@kanakinternational.org',
     },
-    {
-      icon: Phone,
-      title: 'Call Us',
-      content: '+91 98765 43210',
-      description: 'Mon to Sat, 9AM to 6PM',
-      href: 'tel:+919876543210',
-    },
+    // {
+    //   icon: Phone,
+    //   title: 'Call Us',
+    //   content: '+91 98765 43210',
+    //   description: 'Mon to Sat, 9AM to 6PM',
+    //   href: 'tel:+919876543210',
+    // },
     {
       icon: MapPin,
       title: 'Visit Us',
-      content: 'Mumbai, Maharashtra',
-      description: 'India - 400001',
+      content: 'Delhi, India',
+      description: 'India - 110045',
       href: '#',
     },
     {
@@ -79,118 +66,6 @@ const Contact = () => {
                 <p className="text-muted-foreground text-sm">{description}</p>
               </a>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Contact Form */}
-      <section className="py-16">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-primary mb-4 animate-fade-in-up">
-              Send Us a Message
-            </h2>
-            <p className="text-xl text-muted-foreground animate-fade-in-up delay-200">
-              Fill out the form below and we'll get back to you as soon as possible
-            </p>
-          </div>
-
-          <div className="bg-background shadow-medium rounded-2xl p-8 animate-fade-in-up delay-400">
-            <form onSubmit={handleSubmit} className="space-y-6">
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div>
-                  <label htmlFor="name" className="block text-sm font-medium text-foreground mb-2">
-                    Full Name *
-                  </label>
-                  <Input
-                    id="name"
-                    name="name"
-                    type="text"
-                    required
-                    placeholder="Enter your full name"
-                    className="h-12"
-                  />
-                </div>
-                <div>
-                  <label htmlFor="email" className="block text-sm font-medium text-foreground mb-2">
-                    Email Address *
-                  </label>
-                  <Input
-                    id="email"
-                    name="email"
-                    type="email"
-                    required
-                    placeholder="Enter your email"
-                    className="h-12"
-                  />
-                </div>
-              </div>
-
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div>
-                  <label htmlFor="phone" className="block text-sm font-medium text-foreground mb-2">
-                    Phone Number
-                  </label>
-                  <Input
-                    id="phone"
-                    name="phone"
-                    type="tel"
-                    placeholder="Enter your phone number"
-                    className="h-12"
-                  />
-                </div>
-                <div>
-                  <label htmlFor="company" className="block text-sm font-medium text-foreground mb-2">
-                    Company Name
-                  </label>
-                  <Input
-                    id="company"
-                    name="company"
-                    type="text"
-                    placeholder="Enter your company name"
-                    className="h-12"
-                  />
-                </div>
-              </div>
-
-              <div>
-                <label htmlFor="subject" className="block text-sm font-medium text-foreground mb-2">
-                  Subject *
-                </label>
-                <Input
-                  id="subject"
-                  name="subject"
-                  type="text"
-                  required
-                  placeholder="What's this regarding?"
-                  className="h-12"
-                />
-              </div>
-
-              <div>
-                <label htmlFor="message" className="block text-sm font-medium text-foreground mb-2">
-                  Message *
-                </label>
-                <Textarea
-                  id="message"
-                  name="message"
-                  rows={6}
-                  required
-                  placeholder="Tell us about your packaging requirements..."
-                  className="resize-none"
-                />
-              </div>
-
-              <div className="text-center">
-                <Button
-                  type="submit"
-                  className="orange-gradient hover:scale-105 transition-transform px-8 py-3 text-lg"
-                >
-                  <Send className="h-5 w-5 mr-2" />
-                  Send Message
-                </Button>
-              </div>
-            </form>
           </div>
         </div>
       </section>

@@ -85,7 +85,7 @@ const Index = () => {
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center text-primary-foreground">
             <h1 className="text-5xl md:text-7xl font-bold mb-6 animate-fade-in-up">
-              Premium <span className="text-accent">Packaging</span>
+              Premium Packaging
               <br />Solutions
             </h1>
             <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto text-primary-foreground/90 animate-fade-in-up delay-200">
@@ -259,7 +259,7 @@ const Index = () => {
                 us a leader in the packaging industry. Every product we deliver meets our 
                 strict quality standards and your business requirements.
               </p>
-              <a href="/about" className="btn-primary">
+              <a href="/about" className="btn-primary text-lg px-8 py-4 inline-flex items-center">
                 Learn More About Us
                 <ArrowRight className="ml-2 h-5 w-5" />
               </a>
