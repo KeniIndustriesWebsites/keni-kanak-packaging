@@ -181,9 +181,6 @@ const About = () => {
             for their packaging needs.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up delay-400">
-            <a href="/contact" className="btn-orange">
-              Get Quote Now
-            </a>
             <a href="/products" className="btn-success">
               View Products
             </a>

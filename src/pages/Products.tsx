@@ -219,10 +219,6 @@ const Products = () => {
                         {product.originalPrice}
                       </span>
                     </div>
-                    <Button className="btn-orange hover:scale-105 transition-transform">
-                      <ShoppingCart className="h-4 w-4 mr-2" />
-                      Quote
-                    </Button>
                   </div>
                 </div>
               </div>
@@ -242,9 +238,6 @@ const Products = () => {
             Contact us for bulk orders and special pricing.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up delay-400">
-            <a href="/contact" className="btn-orange">
-              Request Custom Quote
-            </a>
             <a href="mailto:tushar@kanakinternational.org" className="btn-success">
               Email for Bulk Orders
             </a>

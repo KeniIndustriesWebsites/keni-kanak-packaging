@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Package, Mail, MapPin, Facebook, Twitter, Linkedin, Instagram } from 'lucide-react';
+import { Package, Mail, MapPin, Facebook, Twitter, Linkedin, Instagram, Phone } from 'lucide-react';
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -120,10 +120,22 @@ const Footer = () => {
                 </div>
               </div>
               <div className="flex items-start space-x-3">
+                <Phone className="h-4 w-4 mt-0.5 text-accent" />
+                <div>
+                  <p className="text-sm text-primary-foreground/80">Phone</p>
+                  <a
+                    href="tel:+917983927845"
+                    className="text-sm hover:text-accent transition-colors"
+                  >
+                    +91 7983927845
+                  </a>
+                </div>
+              </div>
+              <div className="flex items-start space-x-3">
                 <MapPin className="h-4 w-4 mt-0.5 text-accent" />
                 <div>
                   <p className="text-sm text-primary-foreground/80">Location</p>
-                  <p className="text-sm">Delhi, India - 110045</p>
+                  <p className="text-sm">12, OLD HBC, SONIPAT, Haryana, 131001</p>
                 </div>
               </div>
             </div>

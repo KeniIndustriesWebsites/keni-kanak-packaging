@@ -250,9 +250,6 @@ const Index = () => {
                         {product.originalPrice}
                       </span>
                     </div>
-                    <Button className="btn-orange hover:scale-105 transition-transform">
-                      Get Quote
-                    </Button>
                   </div>
                 </div>
               </div>
@@ -321,9 +318,6 @@ const Index = () => {
             for their packaging needs. Get your custom quote today!
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up delay-400">
-            <a href="/contact" className="btn-orange text-lg px-8 py-4 hover:scale-105 transition-transform">
-              Get Free Quote
-            </a>
             <a href="mailto:tushar@kanakinternational.org" className="btn-success text-lg px-8 py-4 hover:scale-105 transition-transform">
               Email Us
             </a>

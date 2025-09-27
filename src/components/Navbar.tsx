@@ -52,12 +52,6 @@ const Navbar = () => {
                 )}
               </Link>
             ))}
-            <Link
-              to="/contact"
-              className="btn-orange hover:scale-105 transition-transform"
-            >
-              Get Quote
-            </Link>
           </div>
 
           {/* Mobile menu button */}

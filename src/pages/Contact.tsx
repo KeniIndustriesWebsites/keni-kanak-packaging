@@ -1,9 +1,16 @@
-import { Mail, MapPin, Clock, Sparkles } from 'lucide-react';
+import { Mail, MapPin, Clock, Sparkles, Phone } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 
 const Contact = () => {
 
   const contactInfo = [
+    {
+      icon: Phone,
+      title: 'Call Us',
+      content: '+91 7983927845',
+      description: 'Available during business hours',
+      href: 'tel:+917983927845',
+    },
     {
       icon: Mail,
       title: 'Email Us',
@@ -14,8 +21,8 @@ const Contact = () => {
     {
       icon: MapPin,
       title: 'Visit Us',
-      content: 'Delhi, India',
-      description: 'India - 110045',
+      content: '12, OLD HBC, SONIPAT',
+      description: 'Haryana, 131001',
       href: '#',
     },
     {
