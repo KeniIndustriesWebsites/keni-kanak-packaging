@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
-import kanakLogo from '@/assets/kanak-logo.png';
+import kanakLogo from '@/assets/kanak-logo.jpeg';
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -29,7 +29,7 @@ const Navbar = () => {
               alt="Kanak International Logo" 
               className="h-10 w-10 group-hover:scale-105 transition-transform"
             />
-            <span className="font-bold text-xl text-[#9a4e19]">
+            <span className="font-bold text-xl text-[#ed3236]">
               Kanak International
             </span>
           </Link>
