@@ -6,34 +6,34 @@ import { Badge } from '@/components/ui/badge';
 const testimonials = [
   {
     name: 'Rajesh Kumar',
-    company: 'Kumar Electronics',
-    location: 'Delhi',
+    company: 'TechNova Electronics Pvt Ltd',
+    location: 'Gurgaon',
     rating: 5,
-    text: 'Exceptional quality bubble wraps! Our delicate electronic items have never been safer during shipping. The delivery was super fast too.',
+    text: 'Kanak\'s precision-engineered protective packaging has reduced our product damage by 85%. Their manufacturing quality and technical consultation have been invaluable for our electronics export business.',
     verified: true,
   },
   {
     name: 'Priya Sharma',
-    company: 'Sharma Handicrafts',
-    location: 'Jaipur',
+    company: 'Indo Global Export Corporation',
+    location: 'Mumbai',
     rating: 5,
-    text: 'The corrugated boxes are incredibly sturdy and cost-effective. Perfect for our handicraft exports. Highly recommend Kanak International!',
+    text: 'Outstanding manufacturing capabilities and custom packaging solutions. Their ISO-certified production process ensures consistent quality for our international shipments. Truly professional partnership.',
     verified: true,
   },
   {
     name: 'Mohammad Ali',
-    company: 'Ali Textiles',
-    location: 'Delhi',
+    company: 'Apex Manufacturing Solutions',
+    location: 'Chennai',
     rating: 5,
-    text: 'Outstanding customer service and premium packaging materials. The eco-friendly options align perfectly with our sustainability goals.',
+    text: 'Exceptional production capacity and quality control systems. Kanak\'s advanced manufacturing facility delivers complex custom packaging requirements with remarkable precision and reliability.',
     verified: true,
   },
   {
-    name: 'Sunita Patel',
-    company: 'Patel Pharmaceuticals',
+    name: 'Dr. Sunita Patel',
+    company: 'PharmaTech Industries Ltd',
     location: 'Ahmedabad',
     rating: 5,
-    text: 'Reliable, professional, and always on time. The packaging quality has significantly reduced our product damage rates.',
+    text: 'Superior manufacturing standards meeting pharmaceutical industry requirements. Their technical expertise and compliance with regulatory standards make them our preferred packaging manufacturing partner.',
     verified: true,
   }
 ];
@@ -44,13 +44,13 @@ const TestimonialsCarousel = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <Badge className="mb-4 bg-gradient-to-r from-primary to-accent text-white border-0 animate-glow">
-            Customer Stories
+            Industry Partners
           </Badge>
           <h2 className="text-4xl md:text-5xl font-bold text-primary mb-6 animate-fade-in-up">
-            What Our Clients Say
+            Trusted by Industry Leaders
           </h2>
           <p className="text-xl text-muted-foreground animate-fade-in-up delay-200">
-            Don't just take our word for it - hear from satisfied customers across India
+            Manufacturing partnerships that drive business success across diverse industries
           </p>
         </div>
 
@@ -104,7 +104,7 @@ const TestimonialsCarousel = () => {
           <div className="inline-flex items-center space-x-2 bg-background/60 backdrop-blur-lg px-6 py-3 rounded-full border border-white/20">
             <Star className="w-5 h-5 fill-yellow-400 text-yellow-400" />
             <span className="font-semibold text-primary">4.9/5</span>
-            <span className="text-muted-foreground">average rating from 500+ customers</span>
+            <span className="text-muted-foreground">average rating from 500+ industrial partners</span>
           </div>
         </div>
       </div>

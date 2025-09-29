@@ -4,36 +4,36 @@ import { Badge } from '@/components/ui/badge';
 
 const faqs = [
   {
-    question: "What types of packaging materials do you offer?",
-    answer: "We offer a comprehensive range of packaging materials including bubble wraps, corrugated boxes, packaging tapes, stretch films, courier bags, and custom packaging solutions. All our products are available in various sizes and specifications to meet your specific needs.",
+    question: "What are your manufacturing capabilities and production capacity?",
+    answer: "Our state-of-the-art 50,000 sq ft facility features advanced manufacturing lines for bubble wrap, corrugated boxes, packaging tapes, and specialized protective materials. With ISO 9001:2015 certification, we maintain daily production capacity of 10,000+ units across all product lines with 24/7 operational flexibility.",
   },
   {
-    question: "Do you provide eco-friendly packaging options?",
-    answer: "Yes! We're committed to sustainability and offer a wide range of eco-friendly packaging materials made from recycled and biodegradable materials. Our green packaging solutions help reduce environmental impact while maintaining excellent protection for your products.",
+    question: "Do you offer custom manufacturing and product development services?",
+    answer: "Yes! Our dedicated R&D team and custom manufacturing division specialize in developing bespoke packaging solutions. We provide end-to-end services including design consultation, prototype development, custom tooling, and full-scale production for unique packaging requirements.",
   },
   {
-    question: "What are your minimum order quantities?",
-    answer: "Our minimum order quantities vary by product type. For standard items like bubble wrap and packaging tape, we offer flexible quantities starting from small orders. For bulk purchases and custom packaging, we provide attractive discounts and can accommodate large volume requirements.",
+    question: "What quality certifications and standards do you maintain?",
+    answer: "We maintain ISO 9001:2015 quality management certification with comprehensive quality control systems. Our manufacturing processes comply with BIS standards, export quality norms, and international packaging safety requirements. Every batch undergoes multi-stage quality testing.",
   },
   {
-    question: "How fast is your delivery across India?",
-    answer: "We provide fast nationwide delivery across India. Standard delivery takes 3-5 business days for most locations, while express delivery options are available for urgent requirements. We work with reliable logistics partners to ensure timely and safe delivery of your orders.",
+    question: "What are your minimum order quantities for bulk manufacturing?",
+    answer: "MOQ varies by product complexity and customization level. Standard products: 1000+ units, Custom manufacturing: 5000+ units, Specialized industrial packaging: As per technical requirements. We offer flexible production scheduling and inventory management for established partners.",
   },
   {
-    question: "Do you offer custom packaging solutions?",
-    answer: "Absolutely! We specialize in custom packaging solutions tailored to your specific requirements. Our team can help design and manufacture custom boxes, branded packaging, and specialized protective materials for your unique products and business needs.",
+    question: "How do you ensure consistent quality in high-volume production?",
+    answer: "Our quality assurance includes automated inspection systems, statistical process control, raw material testing, and final product validation. We maintain batch traceability, implement Six Sigma methodologies, and conduct regular quality audits across all production stages.",
   },
   {
-    question: "What payment methods do you accept?",
-    answer: "We accept various payment methods including bank transfers, UPI, credit/debit cards, and for established business customers, we also offer credit terms. All transactions are secure and processed through encrypted payment gateways.",
+    question: "Do you provide technical consultation and packaging engineering services?",
+    answer: "Absolutely! Our technical team offers comprehensive packaging engineering services including material selection, structural design optimization, protection analysis, cost optimization, and regulatory compliance consultation for complex industrial applications.",
   },
   {
-    question: "Can I get samples before placing a bulk order?",
-    answer: "Yes, we encourage customers to request samples before placing bulk orders. This helps ensure the packaging materials meet your quality standards and requirements. Contact our sales team to arrange sample delivery for evaluation.",
+    question: "What are your lead times for custom manufacturing projects?",
+    answer: "Lead times depend on project complexity: Standard customization: 7-15 days, New product development: 21-45 days, Complex engineering projects: 45-90 days. We provide detailed project timelines and milestone tracking for all manufacturing contracts.",
   },
   {
-    question: "Do you provide packaging consultation services?",
-    answer: "Yes, our experienced team offers comprehensive packaging consultation services. We can help you choose the right materials, optimize packaging costs, improve product protection, and develop sustainable packaging strategies for your business.",
+    question: "Do you offer contract manufacturing and private labeling services?",
+    answer: "Yes, we provide comprehensive contract manufacturing services including private labeling, branded packaging production, and OEM manufacturing partnerships. Our facility is equipped to handle complete supply chain integration for manufacturing partners.",
   }
 ];
 
@@ -47,7 +47,7 @@ const FAQSection = () => {
             FAQ
           </Badge>
           <h2 className="text-4xl md:text-5xl font-bold text-primary mb-6 animate-fade-in-up">
-            Frequently Asked Questions
+            Manufacturing & Technical FAQ
           </h2>
           <p className="text-xl text-muted-foreground animate-fade-in-up delay-200">
             Get answers to the most common questions about our packaging solutions

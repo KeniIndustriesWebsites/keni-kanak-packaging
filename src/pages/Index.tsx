@@ -13,49 +13,49 @@ import packagingTapeImg from '@/assets/packaging-tape.jpg';
 const Index = () => {
   const highlights = [
     {
-      icon: Truck,
-      title: 'Fast Delivery',
-      description: 'Quick delivery across India with reliable logistics partners',
+      icon: Award,
+      title: 'ISO Certified Manufacturing',
+      description: 'State-of-the-art production facilities with ISO 9001:2015 quality certification',
       color: 'accent-gradient',
     },
     {
       icon: Leaf,
-      title: 'Eco-Friendly Materials',
-      description: 'Sustainable packaging solutions that protect the environment',
+      title: 'Sustainable Production',
+      description: 'Eco-friendly manufacturing processes with 100% recyclable materials',
       color: 'accent-gradient',
     },
     {
-      icon: Percent,
-      title: 'Bulk Order Discounts',
-      description: 'Special pricing for bulk orders and long-term partnerships',
+      icon: Package,
+      title: 'Custom Manufacturing',
+      description: 'Bespoke packaging solutions with advanced R&D and design capabilities',
       color: 'orange-gradient',
     },
   ];
 
   const featuredProducts = [
     {
-      name: 'Bubble Wrap Rolls',
+      name: 'Multi-Layer Bubble Wrap Rolls',
       image: bubbleWrapImg,
       price: '₹450',
       originalPrice: '₹500',
       rating: 4.8,
-      description: 'Premium quality bubble wrap for fragile item protection',
+      description: 'Precision-manufactured protective packaging with superior cushioning technology',
     },
     {
-      name: 'Corrugated Boxes',
+      name: 'Industrial Corrugated Boxes',
       image: corrugatedBoxesImg,
       price: '₹25',
       originalPrice: '₹30',
       rating: 4.9,
-      description: 'Strong cardboard boxes for shipping and storage',
+      description: 'High-strength engineered boxes manufactured for heavy-duty applications',
     },
     {
-      name: 'Packaging Tape',
+      name: 'Professional Packaging Tape',
       image: packagingTapeImg,
       price: '₹120',
       originalPrice: '₹150',
       rating: 4.7,
-      description: 'High-adhesive tape for secure package sealing',
+      description: 'Industrial-grade adhesive tape with enhanced tensile strength',
     },
   ];
 
@@ -67,12 +67,12 @@ const Index = () => {
   ];
 
   const benefits = [
-    'Premium quality materials',
-    'Competitive pricing',
-    'Fast nationwide delivery',
-    'Excellent customer support',
-    'Custom packaging solutions',
-    'Eco-friendly options',
+    'ISO 9001:2015 certified manufacturing',
+    'Advanced quality control systems',
+    'High-capacity production lines',
+    'Technical packaging consultation',
+    'Custom tooling and R&D services',
+    'Industry-specific solutions',
   ];
 
   return (
@@ -93,12 +93,12 @@ const Index = () => {
               Trusted
             </Badge>
             <h1 className="text-5xl md:text-7xl font-bold mb-6 animate-fade-in-up delay-100">
-              Premium Packaging
-              <br />Solutions
+              Leading Packaging
+              <br />Manufacturer
             </h1>
             <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto text-primary-foreground/90 animate-fade-in-up delay-200">
-              Your trusted partner for high-quality, eco-friendly packaging materials. 
-              From bubble wraps to corrugated boxes, we've got your business covered.
+              Advanced manufacturing facilities producing premium packaging solutions for industries across India. 
+              ISO certified quality, custom manufacturing, and innovative protective packaging solutions.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up delay-400">
               <a href="/products" className="flex items-center justify-center btn-orange text-lg px-8 py-4 hover:scale-105 transition-transform">
@@ -158,13 +158,13 @@ const Index = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <Badge variant="gradient" className="mb-4 animate-glow">
-              Why Choose Us
+              Manufacturing Excellence
             </Badge>
             <h2 className="text-4xl md:text-5xl font-bold text-primary mb-6 animate-fade-in-up">
-              Why Choose Kanak International?
+              Industry-Leading Manufacturing Standards
             </h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto animate-fade-in-up delay-200">
-              We're committed to providing the best packaging solutions with unmatched quality and service.
+              Advanced production capabilities, rigorous quality control, and innovative packaging solutions for diverse industrial applications.
             </p>
           </div>
 
@@ -186,7 +186,7 @@ const Index = () => {
           {/* Benefits List */}
           <div className="bg-gradient-to-r from-primary/5 to-accent/5 rounded-2xl p-8 glass-effect animate-fade-in-up delay-600">
             <h3 className="text-2xl font-bold text-primary mb-6 text-center">
-              What Makes Us Different
+              Our Manufacturing Advantages
             </h3>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
               {benefits.map((benefit, index) => (
@@ -271,20 +271,20 @@ const Index = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div className="animate-slide-in-left">
               <h2 className="text-4xl md:text-5xl font-bold text-primary mb-6">
-                Trusted
+                Manufacturing Excellence
               </h2>
               <p className="text-xl text-muted-foreground mb-6 leading-relaxed">
-                For over 15 years, Kanak International has been India's trusted partner 
-                for premium packaging solutions. We've grown from a small family business 
-                to serving over 500 satisfied customers across the country.
+                For over 15 years, Kanak International has been pioneering advanced packaging 
+                manufacturing in India. Our 50,000 sq ft facility houses cutting-edge machinery 
+                and serves Fortune 500 companies and growing enterprises nationwide.
               </p>
               <p className="text-muted-foreground mb-8 leading-relaxed">
-                Our commitment to quality, innovation, and customer satisfaction has made 
-                us a leader in the packaging industry. Every product we deliver meets our 
-                strict quality standards and your business requirements.
+                Our ISO-certified production processes, dedicated R&D team, and continuous 
+                innovation have positioned us as India's preferred packaging manufacturer. 
+                Every product undergoes rigorous quality testing to meet international standards.
               </p>
               <a href="/about" className="btn-primary text-lg px-8 py-4 inline-flex items-center">
-                Learn More About Us
+                Explore Our Facilities
                 <ArrowRight className="ml-2 h-5 w-5" />
               </a>
             </div>
@@ -314,8 +314,8 @@ const Index = () => {
             Ready to Get Started?
           </h2>
           <p className="text-xl text-primary-foreground/90 mb-8 animate-fade-in-up delay-200">
-            Join hundreds of satisfied customers who trust Kanak International 
-            for their packaging needs. Get your custom quote today!
+            Join 500+ businesses who trust our manufacturing excellence for their 
+            packaging requirements. Request a custom manufacturing quote today!
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up delay-400">
             <a href="mailto:tushar@kanakinternational.org" className="btn-success text-lg px-8 py-4 hover:scale-105 transition-transform">

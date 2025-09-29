@@ -14,23 +14,23 @@ const About = () => {
 
   const values = [
     {
-      title: 'Quality First',
-      description: 'We never compromise on the quality of our packaging materials, ensuring your products are protected.',
+      title: 'Manufacturing Excellence',
+      description: 'ISO-certified production processes with rigorous quality control at every manufacturing stage.',
       icon: Shield,
     },
     {
-      title: 'Customer Focus',
-      description: 'Our customers are at the heart of everything we do. We listen, understand, and deliver beyond expectations.',
-      icon: Users,
+      title: 'Technical Innovation',
+      description: 'Advanced R&D capabilities developing next-generation protective packaging solutions.',
+      icon: Target,
     },
     {
-      title: 'Eco-Friendly',
-      description: 'Committed to sustainable packaging solutions that protect both your products and the environment.',
+      title: 'Sustainable Production',
+      description: 'Environmentally responsible manufacturing with 100% recyclable materials and waste reduction.',
       icon: Heart,
     },
     {
-      title: 'Fast Delivery',
-      description: 'Quick turnaround times and reliable delivery across India to keep your business moving.',
+      title: 'Production Capacity',
+      description: 'High-volume manufacturing capabilities with flexible production scheduling for urgent requirements.',
       icon: Truck,
     },
   ];
@@ -82,7 +82,7 @@ const About = () => {
             About Kanak International  
           </h1>
           <p className="text-xl md:text-2xl text-primary-foreground/90 animate-fade-in-up delay-200">
-            Your Trusted Packaging Partner Since 2008
+            Advanced Manufacturing Excellence Since 2008
           </p>
         </div>
 
@@ -101,40 +101,42 @@ const About = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div className="animate-slide-in-left">
               <h2 className="text-3xl md:text-4xl font-bold text-primary mb-6">
-                Our Story
+                Manufacturing Heritage
               </h2>
               <div className="space-y-4 text-muted-foreground leading-relaxed">
                 <p>
-                  Founded in 2008, Kanak International began as a small family business with a 
-                  simple vision: to provide high-quality packaging solutions that businesses 
-                  could rely on. What started in a modest warehouse in Delhi has grown into 
-                  one of India's most trusted packaging suppliers.
+                  Established in 2008, Kanak International pioneered advanced packaging 
+                  manufacturing with a vision to deliver world-class protective packaging 
+                  solutions. Our state-of-the-art 50,000 sq ft facility in Delhi houses 
+                  cutting-edge manufacturing equipment and ISO-certified production lines.
                 </p>
                 <p>
-                  Over the years, we've expanded our product range to include everything from 
-                  bubble wraps and corrugated boxes to specialized industrial packaging 
-                  materials. Our commitment to quality and customer satisfaction has earned 
-                  us the trust of over 500 businesses across India.
+                  Our manufacturing capabilities span precision bubble wrap production, 
+                  corrugated box engineering, high-performance adhesive tape manufacturing, 
+                  and specialized industrial packaging solutions. With advanced quality control 
+                  systems and dedicated R&D facilities, we serve Fortune 500 companies and 
+                  growing enterprises across multiple industries.
                 </p>
                 <p>
-                  Today, we continue to innovate and adapt to meet the evolving needs of 
-                  modern businesses while staying true to our core values of quality, 
-                  reliability, and exceptional service.
+                  Today, our manufacturing excellence, technical innovation, and custom 
+                  production capabilities position us as India's preferred packaging 
+                  manufacturer for complex industrial applications and high-volume requirements.
                 </p>
               </div>
             </div>
             <div className="animate-slide-in-right">
               <div className="bg-gradient-to-br from-primary/5 to-accent/5 p-8 rounded-2xl">
-                <h3 className="text-2xl font-bold text-primary mb-4">Our Mission</h3>
+                <h3 className="text-2xl font-bold text-primary mb-4">Manufacturing Mission</h3>
                 <p className="text-muted-foreground leading-relaxed mb-6">
-                  To be India's leading packaging solutions provider by delivering innovative, 
-                  sustainable, and cost-effective packaging materials that protect products 
-                  and exceed customer expectations.
+                  To be India's premier packaging manufacturer, delivering precision-engineered 
+                  protective solutions through advanced production technologies, rigorous quality 
+                  standards, and innovative manufacturing processes that exceed industry benchmarks.
                 </p>
-                <h3 className="text-2xl font-bold text-primary mb-4">Our Vision</h3>
+                <h3 className="text-2xl font-bold text-primary mb-4">Industry Vision</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  To create a sustainable future where every package is designed with care 
-                  for both the product it protects and the environment we share.
+                  To lead the transformation of India's packaging manufacturing landscape 
+                  through sustainable production methods, cutting-edge technology adoption, 
+                  and collaborative partnerships that drive industrial growth.
                 </p>
               </div>
             </div>
@@ -147,10 +149,10 @@ const About = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-primary mb-4 animate-fade-in-up">
-              Our Values
+              Manufacturing Principles
             </h2>
             <p className="text-xl text-muted-foreground animate-fade-in-up delay-200">
-              The principles that guide everything we do
+              Core manufacturing standards that drive our production excellence
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
