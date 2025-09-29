@@ -1,5 +1,6 @@
 import { ShoppingCart, Star, Truck, Shield } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { useState } from 'react';
 import bubbleWrapImg from '@/assets/bubble-wrap.jpg';
 import corrugatedBoxesImg from '@/assets/corrugated-boxes.jpg';
 import packagingTapeImg from '@/assets/packaging-tape.jpg';
@@ -8,6 +9,8 @@ import courierBagsImg from '@/assets/courier-bags.jpg';
 import productsCollectionImg from '@/assets/products-collection.jpg';
 
 const Products = () => {
+  const [selectedCategory, setSelectedCategory] = useState('All Products');
+
   const categories = [
     'All Products',
     'Bubble Wraps',
@@ -15,6 +18,12 @@ const Products = () => {
     'Packaging Tapes',
     'Stretch Films',
     'Courier Bags',
+    'Industrial Bags',
+    'Protective Materials',
+    'Specialty Papers',
+    'Industrial Bags',
+    'Protective Materials',
+    'Specialty Papers',
   ];
 
   const products = [
@@ -96,23 +105,132 @@ const Products = () => {
       features: ['Manufacturing precision', 'Standardized dimensions', 'Consistent protection', 'Application-specific'],
       inStock: true,
     },
+    {
+      id: 7,
+      name: 'EPE Foam Sheets',
+      category: 'Protective Materials',
+      image: bubbleWrapImg,
+      price: '₹280',
+      originalPrice: '₹320',
+      rating: 4.7,
+      reviews: 145,
+      description: 'High-density expanded polyethylene foam sheets for superior cushioning and shock absorption.',
+      features: ['Impact resistance', 'Lightweight protection', 'Chemical resistant', 'Custom thickness'],
+      inStock: true,
+    },
+    {
+      id: 8,
+      name: 'PP Strapping Rolls',
+      category: 'Industrial Bags',
+      image: packagingTapeImg,
+      price: '₹650',
+      originalPrice: '₹750',
+      rating: 4.6,
+      reviews: 78,
+      description: 'Heavy-duty polypropylene strapping for industrial bundling and securing heavy loads.',
+      features: ['High tensile strength', 'Weather resistant', 'Machine grade', 'Color-coded options'],
+      inStock: true,
+    },
+    {
+      id: 9,
+      name: 'FIBC Bulk Bags',
+      category: 'Industrial Bags',
+      image: courierBagsImg,
+      price: '₹180',
+      originalPrice: '₹220',
+      rating: 4.9,
+      reviews: 203,
+      description: 'Flexible intermediate bulk containers for safe transport of dry flowable materials.',
+      features: ['1000kg capacity', 'UN certified', 'Discharge spout', 'Custom specifications'],
+      inStock: true,
+    },
+    {
+      id: 10,
+      name: 'Container Liners',
+      category: 'Industrial Bags',
+      image: stretchFilmImg,
+      price: '₹450',
+      originalPrice: '₹520',
+      rating: 4.8,
+      reviews: 134,
+      description: 'Polyethylene container liners for bulk cargo protection during shipping.',
+      features: ['Moisture barrier', 'Custom fit', 'Food grade available', 'Anti-static options'],
+      inStock: true,
+    },
+    {
+      id: 11,
+      name: 'Kraft Paper Rolls',
+      category: 'Specialty Papers',
+      image: corrugatedBoxesImg,
+      price: '₹85',
+      originalPrice: '₹95',
+      rating: 4.5,
+      reviews: 89,
+      description: 'Premium kraft paper for wrapping, void fill, and industrial packaging applications.',
+      features: ['Virgin fiber', 'High burst strength', 'Eco-friendly', 'Multiple grades'],
+      inStock: true,
+    },
+    {
+      id: 12,
+      name: 'Void Fill Peanuts',
+      category: 'Protective Materials',
+      image: bubbleWrapImg,
+      price: '₹45',
+      originalPrice: '₹55',
+      rating: 4.4,
+      reviews: 167,
+      description: 'Biodegradable void fill peanuts made from corn starch for eco-friendly packaging.',
+      features: ['100% biodegradable', 'Static-free', 'Lightweight', 'Dissolves in water'],
+      inStock: true,
+    },
+    {
+      id: 13,
+      name: 'Laminated Films',
+      category: 'Protective Materials',
+      image: stretchFilmImg,
+      price: '₹320',
+      originalPrice: '₹380',
+      rating: 4.7,
+      reviews: 112,
+      description: 'Multi-layer laminated films with superior barrier properties for industrial applications.',
+      features: ['Moisture barrier', 'UV protection', 'Heat sealable', 'Custom printing'],
+      inStock: true,
+    },
+    {
+      id: 14,
+      name: 'Woven Poly Bags',
+      category: 'Industrial Bags',
+      image: courierBagsImg,
+      price: '₹12',
+      originalPrice: '₹15',
+      rating: 4.6,
+      reviews: 298,
+      description: 'Durable woven polypropylene bags for agricultural and industrial bulk packaging.',
+      features: ['High load capacity', 'Tear resistant', 'Reusable', 'Custom printing'],
+      inStock: true,
+    },
   ];
+
+  // Filter products based on selected category
+  const filteredProducts = selectedCategory === 'All Products' 
+    ? products 
+    : products.filter(product => product.category === selectedCategory);
 
   const benefits = [
     {
       icon: Shield,
-      title: 'Quality Assured',
-      description: 'All products undergo rigorous quality checks',
+      title: 'ISO Certified Manufacturing',
+      description: 'All products manufactured under ISO 9001:2015 standards',
     },
     {
       icon: Truck,
-      title: 'Fast Delivery',
-      description: 'Quick delivery across India',
+      title: 'High Production Capacity',
+      description: 'Advanced facilities with 24/7 manufacturing capabilities',
     },
     {
       icon: Star,
-      title: 'Best Prices',
-      description: 'Competitive pricing with bulk discounts',
+      title: 'Custom Manufacturing',
+      description: 'Bespoke solutions with R&D and technical consultation',
     },
   ];
 
@@ -128,10 +246,10 @@ const Products = () => {
         </div>
         <div className="relative z-10 text-center text-primary-foreground px-4">
           <h1 className="text-4xl md:text-5xl font-bold mb-4 animate-fade-in-up">
-            Our Products
+            Manufacturing Product Range
           </h1>
           <p className="text-xl md:text-2xl text-primary-foreground/90 animate-fade-in-up delay-200">
-            Premium Packaging Solutions for Every Need
+            Comprehensive Industrial Packaging Solutions for All Industries
           </p>
         </div>
       </section>
@@ -147,8 +265,9 @@ const Products = () => {
             {categories.map((category, index) => (
               <Button
                 key={category}
-                variant={index === 0 ? "default" : "outline"}
-                className={`${index === 0 ? 'btn-primary' : ''} animate-fade-in-up delay-${(index + 1) * 100}`}
+                variant={selectedCategory === category ? "default" : "outline"}
+                className={`${selectedCategory === category ? 'btn-primary' : ''} animate-fade-in-up delay-${(index + 1) * 100}`}
+                onClick={() => setSelectedCategory(category)}
               >
                 {category}
               </Button>
@@ -157,7 +276,7 @@ const Products = () => {
 
           {/* Products Grid */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {products.map((product, index) => (
+            {filteredProducts.map((product, index) => (
               <div
                 key={product.id}
                 className={`bg-background rounded-xl shadow-soft hover:shadow-medium transition-all duration-300 overflow-hidden hover-lift animate-fade-in-up delay-${(index + 1) * 100}`}
